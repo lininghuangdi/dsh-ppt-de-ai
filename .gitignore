@@ -5,3 +5,8 @@ Thumbs.db
 *.pptx
 *.pptd/
 .ppt-work/
+
+# local build artifacts
+.publish/
+dist/
+*.tgz
